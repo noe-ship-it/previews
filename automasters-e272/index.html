@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concept mock: Auto Masters homepage</title>
+<style>
+:root{--red:#891519;--red-d:#6a1013;--ink:#000;--grey:#f3f3f3;--line:#d9d9d9}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 "Open Sans","Segoe UI",system-ui,Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2{font-family:Montserrat,"Segoe UI",Verdana,sans-serif;font-weight:700;line-height:1.2}
+h3{font-family:"Avenir","Segoe UI",system-ui,sans-serif;font-weight:400;font-size:21px;margin:0 0 8px}
+a{color:var(--red)}
+:focus-visible{outline:3px solid #ffbf47;outline-offset:2px}
+.banner{background:#000;color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-weight:700}
+header{border-top:8px solid var(--red);background:#fff}
+.top{max-width:1100px;margin:auto;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between}
+.logo{font-size:30px;font-weight:300;letter-spacing:1px;text-decoration:none;color:#444}
+.logo b{font-weight:700;color:var(--red)}
+.top a.tel{font-size:18px;color:#000;text-decoration:none;font-style:italic}
+nav{background:var(--red)}
+nav ul{list-style:none;margin:0 auto;padding:0;max-width:1100px;display:flex;flex-wrap:wrap;justify-content:center}
+nav a{display:block;padding:14px 16px;color:#fff;font-weight:700;font-size:15px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{text-align:center;padding:48px 16px 40px;max-width:900px;margin:auto}
+.hero h1{font-size:clamp(24px,5vw,34px);margin:0 0 12px}
+.hero p{font-size:18px;margin:0 0 24px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;background:var(--red);color:#fff;border:2px solid var(--red);padding:14px 28px;font:inherit;font-size:20px;text-transform:uppercase;letter-spacing:1px;text-decoration:none;cursor:pointer;min-height:48px}
+.btn:hover{background:var(--red-d)}
+.btn.alt{background:#fff;color:var(--red)}
+.btn.alt:hover{background:var(--grey)}
+.small{font-size:14px;margin-top:12px}
+section{padding:40px 16px}
+.wrap{max-width:1100px;margin:auto}
+.grey{background:var(--grey)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:#fff;border-top:4px solid var(--red);padding:20px;border:1px solid var(--line);border-top:4px solid var(--red)}
+ul.svc{columns:2 220px;padding-left:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px}
+form{background:#fff;border:1px solid var(--line);border-top:4px solid var(--red);padding:20px}
+label{display:block;font-weight:700;margin:14px 0 4px}
+input,select,textarea{width:100%;font:inherit;padding:11px;border:1px solid #666;border-radius:0;background:#fff}
+textarea{min-height:100px}
+.note{font-size:14px;color:#333}
+#ok{display:none;background:#eef6ee;border:1px solid #2d6a2d;padding:12px;margin-top:14px}
+footer{background:#000;color:#fff;padding:36px 16px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer a{color:#fff}
+footer h2{font-size:16px;margin:0 0 8px}
+nav .ph{display:block;padding:14px 16px;color:#fff;font-weight:700;font-size:15px;opacity:.75;cursor:not-allowed}
+@media (max-width:600px){
+.top{flex-direction:column;align-items:flex-start;gap:6px}
+nav ul{justify-content:flex-start}
+nav a,nav .ph{padding:12px 12px;font-size:14px}
+.hero{padding:32px 16px 28px}
+.btns{flex-direction:column}.btns .btn{width:100%;text-align:center}
+.cards{grid-template-columns:1fr}
+.two{grid-template-columns:1fr;gap:24px}
+.btn{font-size:18px;padding:12px 18px}
+form{padding:16px}
+}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Concept mock made to show what could be improved. Not their live website.</div>
+<header>
+ <div class="top">
+  <a class="logo" href="#top">auto <b>masters</b></a>
+  <a class="tel" href="tel:+14032337323">Call 403-233-7323</a>
+  <a class="tel" href="mailto:auto.masters@hotmail.com">auto.masters@hotmail.com</a>
+ </div>
+ <nav aria-label="Main"><ul>
+  <li><a href="#top">Home</a></li><li><a href="#services">Services</a></li><li><span class="ph" title="Placeholder: this page exists on their live site, not built in this mock">FAQ's</span></li><li><span class="ph" title="Placeholder: this page exists on their live site, not built in this mock">Industry Links</span></li><li><span class="ph" title="Placeholder: this page exists on their live site, not built in this mock">Testimonials</span></li><li><a href="#contact">Contact Us</a></li>
+ </ul></nav>
+</header>
+<main id="top">
+ <div class="hero">
+  <h1>Trusted Experts in Toyota, Honda, Nissan, Kia and Hyundai.</h1>
+  <p>From routine maintenance to repairs, we know your vehicle inside and out. Honest service. Expert care.</p>
+  <div class="btns">
+   <a class="btn" href="tel:+14032337323">Call 403-233-7323</a>
+   <a class="btn alt" href="#enquire">Send an enquiry</a>
+  </div>
+  <p class="small">Mon-Fri 8:30am-5:30pm. Closed Saturday and Sunday. After hours? Send an enquiry below and the shop can reply when it opens [owner to confirm reply time].</p>
+ </div>
+
+ <section class="grey"><div class="wrap">
+  <h2>Trusted Import Auto Specialists in Calgary Since 1998</h2>
+  <p>Auto Masters has been a family run business since 1998. We specialize in Toyota, Lexus, Honda, Acura, Nissan, Infiniti, Kia, Hyundai, Subaru and all other Japanese and South Korean imports. We also service domestic brands. Servicing cars, SUVs and light trucks.</p>
+  <p>When you leave your car at Auto Masters you deal directly with the technician. Open and honest, we let you know just how urgent the repair is. We only do what is needed to keep your drive safe, and your car lasting longer.</p>
+ </div></section>
+
+ <section id="services"><div class="wrap">
+  <h2>Our Services</h2>
+  <div class="cards">
+   <div class="card"><h3>Complete Care</h3><p>Complete automotive care from routine maintenance to diagnostics, brakes, steering, suspension, and more, all in one place.</p></div>
+   <div class="card"><h3>Regular Maintenance</h3><p>Regular check-ups keep your warranty valid, extend your car's life, and prevent costly repairs down the road.</p></div>
+   <div class="card"><h3>Tires</h3><p>Not tied to a specific brand. Quotes include mounting, new valves and balancing. Seasonal changeovers and tire storage are listed on their Tires page [owner to confirm current availability].</p></div>
+   <div class="card"><h3>Out of Province Vehicle Inspection</h3><p>Ensure your vehicle meets Alberta requirements with a thorough out-of-province inspection.</p></div>
+   <div class="card"><h3>Pre-Purchase Inspection</h3><p>Know what you're buying with a detailed inspection of the vehicle's condition and performance.</p></div>
+   <div class="card"><h3>Insurance Inspection</h3><p>Reliable vehicle inspections to help keep your coverage current and your vehicle protected.</p></div>
+  </div>
+  <h3 style="margin-top:28px">Full Service Shop</h3>
+  <ul class="svc">
+   <li>Oil Changes</li><li>Brakes</li><li>Wheel Alignment</li><li>Front End Work</li><li>Fluid Services</li><li>Insurance Inspection</li><li>Heating &amp; Air Conditioning Services</li><li>Engine and Transmission Change Out</li><li>Driveline Service</li><li>Tire Sales and Repairs</li><li>Fleet Services</li><li>Peace of Mind Inspection</li>
+  </ul>
+ </div></section>
+
+ <section class="grey" id="enquire"><div class="wrap two">
+  <div id="contact">
+   <h2>Book a service</h2>
+   <p>Questions? Ready to book? Call us today and ask for Dan, or send the form and the shop can follow up.</p>
+   <p><a class="btn" href="tel:+14032337323">Call 403-233-7323</a></p>
+   <p><strong>Opening hours</strong><br>Monday - Friday: 8:30am - 5:30pm<br>Saturday and Sunday: Closed</p>
+   <p><strong>Address</strong><br>Bay 1 - 4312 Ogden Road SE<br>Calgary, Alberta, T2G 4V3</p>
+   <p class="note">Concept for the owner to confirm: whether the Contact page button should dial 403-233-7323 (shown here) or another line.</p>
+  </div>
+  <form id="f" novalidate>
+   <h2 style="margin:0 0 4px;font-size:22px">Send an enquiry</h2>
+   <p class="note" style="margin:0">Demo only. This form does not send anything.</p>
+   <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
+   <label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required>
+   <label for="v">Vehicle (make, model, year)</label><input id="v" name="vehicle" placeholder="e.g. Honda Civic 2016">
+   <label for="s">Service needed</label>
+   <select id="s" name="service">
+    <option value="">Choose a service</option>
+    <option>Oil Changes</option><option>Brakes</option><option>Wheel Alignment</option><option>Front End Work</option><option>Fluid Services</option><option>Insurance Inspection</option><option>Heating &amp; Air Conditioning Services</option><option>Engine and Transmission Change Out</option><option>Driveline Service</option><option>Tire Sales and Repairs</option><option>Fleet Services</option><option>Peace of Mind Inspection</option><option>Out of Province Vehicle Inspection</option><option>Pre-Purchase Inspection</option><option>Other / not sure</option>
+   </select>
+   <label for="m">Message</label><textarea id="m" name="message"></textarea>
+   <p style="margin-top:16px"><button class="btn" type="submit">Send enquiry (demo)</button></p>
+   <div id="ok" role="status">Demo only: nothing was sent. In a live version, the shop would get this enquiry and reply [owner to confirm reply time].</div>
+  </form>
+ </div></section>
+
+ <section id="why"><div class="wrap">
+  <h2>Why this page</h2>
+  <p>Goal: more booked enquiries. A visitor ready to book sees a Call button with the shop number at the top of the page and again beside the form, and can leave a request when the shop is closed.</p>
+  <p class="note">FAQ's, Industry Links and Testimonials pages exist on their site; the greyed nav items above are placeholders in this mock.</p>
+ </div></section>
+</main>
+<footer><div class="wrap">
+ <div><h2>OPENING HOURS</h2>Monday - Friday: 8:30am - 5:30pm<br>Saturday and Sunday: Closed</div>
+ <div><h2>CONTACT US</h2>Phone: <a href="tel:+14032337323">403-233-7323</a><br>Email: <a href="mailto:auto.masters@hotmail.com">auto.masters@hotmail.com</a></div>
+ <div><h2>ADDRESS</h2>Bay 1 - 4312 Ogden Road SE<br>Calgary, Alberta, T2G 4V3</div>
+</div>
+<p class="wrap note" style="color:#ccc;margin-top:20px">Concept mock made to show what could be improved. Not their live website. Business name, hours and address as shown on automasters.ca.</p></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
+</script>
+</body>
+</html>
