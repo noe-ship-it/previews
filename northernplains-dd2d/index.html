@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northern Plains Locksmith - concept mock</title>
+<style>
+:root{--orange:#db6f0f;--orange-dark:#a94f00;--ink:#1a1a1a;--grey:#a0a09f;--paper:#fafafa;--blue:#2b6ca3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Helvetica,Arial,sans-serif;font-weight:300;font-size:18px;line-height:1.55;color:var(--ink);background:var(--paper)}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:4px solid #ffd166;outline-offset:3px;box-shadow:0 0 0 7px #000}
+.banner{background:#fff3cd;color:#000;border-bottom:3px solid #000;text-align:center;padding:10px 16px;font-weight:600;font-size:16px}
+header{background:var(--ink);color:#fff}
+.bar{max-width:1100px;margin:0 auto;padding:16px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.badge{width:56px;height:56px;border-radius:50%;background:#000;border:3px solid var(--orange);color:var(--orange);display:grid;place-items:center;font-family:Impact,"Arial Narrow",sans-serif;font-size:11px;letter-spacing:.5px;text-align:center;line-height:1}
+.name{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:34px;letter-spacing:1px;color:var(--orange)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav a{display:block;padding:12px 16px;min-height:44px;background:#fff;color:#000;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:14px;letter-spacing:.5px;text-transform:uppercase;text-decoration:none}
+nav a:hover{background:#000;color:#fff}
+.hero{background:linear-gradient(180deg,rgba(26,26,26,.78),rgba(26,26,26,.92)),repeating-linear-gradient(90deg,#3d3d3c 0 40px,#333 40px 80px);color:#fff;text-align:center;padding:56px 20px 64px}
+.hero .in{max-width:820px;margin:0 auto}
+h1{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;color:var(--orange);font-size:clamp(34px,7vw,64px);line-height:1.05;margin:0 0 14px;letter-spacing:1px}
+.lead{font-size:22px;margin:0 0 8px}
+.dial{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:84px;min-width:min(100%,420px);margin:22px 0 10px;padding:14px 28px;background:var(--orange);color:#000;text-decoration:none;border-radius:6px;font-weight:700;box-shadow:0 4px 0 #6b3300}
+.dial small{font-size:15px;font-weight:600;letter-spacing:1px;text-transform:uppercase}
+.dial strong{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:40px;letter-spacing:1px;line-height:1.1}
+.dial:hover{background:#f08418}
+.hours{font-size:17px;opacity:.95;margin:6px 0 0}
+.tag{font-family:"Brush Script MT","Segoe Script",cursive;color:var(--orange);font-size:30px;margin:26px 0 0}
+section{padding:56px 20px}
+.wrap{max-width:1100px;margin:0 auto}
+h2{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;color:var(--orange-dark);font-size:clamp(30px,5vw,44px);letter-spacing:1px;margin:0 0 8px}
+.sub{margin:0 0 28px;max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--grey);border-radius:6px;padding:24px;border-top:6px solid var(--ink)}
+.card h3{font-family:Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:30px;margin:0 0 10px;letter-spacing:.5px}
+.card ul{margin:0 0 18px;padding-left:20px}
+.card li{margin:4px 0;color:#000;font-weight:400}
+.card .dial{min-height:60px;min-width:0;width:100%;margin:0;padding:10px 16px;box-shadow:none;flex-direction:row;gap:10px}
+.card .dial strong{font-size:24px}
+.card .dial small{font-size:13px}
+.trust{background:var(--ink);color:#fff}
+.trust .wrap{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+.trust p{margin:0;font-size:22px}
+.trust .note{font-size:15px;opacity:.8}
+.contact{background:var(--grey)}
+.contact h2{color:var(--ink)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+.panel{background:#fff;border-radius:6px;padding:24px}
+label{display:block;font-weight:600;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:18px;padding:12px;border:2px solid #555;border-radius:4px;background:#fff;color:#000}
+textarea{min-height:110px}
+button.send{margin-top:18px;min-height:52px;padding:12px 24px;font:inherit;font-weight:700;background:var(--ink);color:#fff;border:0;border-radius:4px;cursor:pointer}
+button.send:hover{background:#000}
+.demo{margin-top:14px;padding:12px;background:#fff3cd;border:2px solid #000;font-weight:600}
+.demo[hidden]{display:none}
+.tbc{font-size:15px;font-weight:600;color:#7a2e00}
+.hero .tbc,.trust .tbc,footer .tbc{color:#ffd166}
+footer{background:#000;color:#ddd;text-align:center;padding:24px 20px;font-size:15px}
+@media (max-width:760px){
+ body{font-size:17px}
+ .bar{padding:12px 14px}
+ .name{font-size:26px}
+ .badge{width:46px;height:46px;font-size:9px}
+ nav{width:100%}
+ nav ul{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+ .hero{padding:36px 16px 44px}
+ .dial{min-width:100%}
+ .dial strong{font-size:36px}
+ .cards,.cgrid{grid-template-columns:1fr}
+ section{padding:40px 16px}
+}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Concept mock made to show what could be improved. Not their live website.</div>
+
+<header>
+ <div class="bar">
+  <a class="brand" href="#top" aria-label="Northern Plains Locksmith, home">
+   <span class="badge" aria-hidden="true">LOCK<br>SMITH</span>
+   <span class="name">Northern Plains Locksmith</span>
+  </a>
+  <nav aria-label="Main">
+   <ul>
+    <li><a href="#automotive">Automotive</a></li>
+    <li><a href="#residential">Residential</a></li>
+    <li><a href="#business">Business</a></li>
+    <li><a href="#contact">Contact us</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+ <div class="hero">
+  <div class="in">
+   <h1>Mobile locksmith in Minot, ND</h1>
+   <p class="lead">Locally owned and operated. Local and out of town services offered.</p>
+   <a class="dial" href="tel:+17018585625" aria-label="Call Northern Plains Locksmith at (701) 858-5625">
+    <small>Tap to call</small>
+    <strong>(701) 858-5625</strong>
+   </a>
+   <p class="hours">Monday thru Saturday, 8:00 AM to 6:00 PM. Closed Sunday. <span class="tbc">[owner to confirm after-hours or emergency calls]</span></p>
+   <p class="tag">We Break Into Cars for A Living</p>
+  </div>
+ </div>
+
+ <section id="services" aria-labelledby="svc">
+  <div class="wrap">
+   <h2 id="svc">What we do</h2>
+   <p class="sub">Three kinds of work, all from one mobile locksmith. Each button below calls the shop straight away.</p>
+   <div class="cards">
+    <article class="card" id="automotive">
+     <h3>Automotive</h3>
+     <ul>
+      <li>Foreign and domestic keys generated when lost</li>
+      <li>Ignition repaired and replaced</li>
+      <li>Transponder (chip) keys</li>
+      <li>VATS keys</li>
+      <li>Locks rekeyed or replaced</li>
+      <li>High security keys</li>
+     </ul>
+     <a class="dial" href="tel:+17018585625" aria-label="Call about automotive locksmith help, (701) 858-5625"><small>Call</small><strong>(701) 858-5625</strong></a>
+    </article>
+    <article class="card" id="residential">
+     <h3>Residential</h3>
+     <ul>
+      <li>Locks repaired</li>
+      <li>Locks rekeyed</li>
+      <li>New lock installation</li>
+      <li>Deadbolts installed</li>
+      <li>Mailbox locks replaced</li>
+     </ul>
+     <a class="dial" href="tel:+17018585625" aria-label="Call about home locksmith help, (701) 858-5625"><small>Call</small><strong>(701) 858-5625</strong></a>
+    </article>
+    <article class="card" id="business">
+     <h3>Business</h3>
+     <ul>
+      <li>New lock sales and installed</li>
+      <li>Locks repaired</li>
+      <li>Locks rekeyed</li>
+      <li>Latch guards installed</li>
+      <li>Deadbolt installed</li>
+      <li>Master key systems</li>
+      <li>Restricted key systems (can't be copied by others)</li>
+     </ul>
+     <a class="dial" href="tel:+17018585625" aria-label="Call about business locksmith help, (701) 858-5625"><small>Call</small><strong>(701) 858-5625</strong></a>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="trust" aria-label="About the business">
+  <div class="wrap">
+   <div>
+    <p>Licensed, Insured, and Bonded.</p>
+    <p class="note">That is their own wording. <span class="tbc">[owner to confirm licence details to show here]</span></p>
+   </div>
+   <div>
+    <p>Areas covered: Minot and surrounding areas.</p>
+    <p class="note">Pays by cash or card. <span class="tbc">[owner to confirm which cards]</span></p>
+   </div>
+  </div>
+ </section>
+
+ <section class="contact" id="contact" aria-labelledby="ct">
+  <div class="wrap cgrid">
+   <div>
+    <h2 id="ct">Contact us</h2>
+    <p class="sub">Call us, or send a request using the form.</p>
+    <a class="dial" href="tel:+17018585625" aria-label="Call (701) 858-5625"><small>Call us</small><strong>(701) 858-5625</strong></a>
+    <p><a href="mailto:NorthernPlainsLock@srt.com">NorthernPlainsLock@srt.com</a></p>
+    <p>Minot, ND 58701<br>Monday thru Saturday, 8:00 AM to 6:00 PM. Closed Sunday.</p>
+   </div>
+   <div class="panel">
+    <h3 style="margin:0;font-family:Impact,'Arial Narrow',sans-serif;font-weight:400;font-size:28px">Request a call back</h3>
+    <p class="tbc">Demo only. This form sends nothing. [owner to confirm where requests should go]</p>
+    <form id="demoform" novalidate>
+     <label for="f-name">Your name</label>
+     <input id="f-name" name="name" type="text" autocomplete="name">
+     <label for="f-phone">Phone number</label>
+     <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+     <label for="f-type">What do you need help with</label>
+     <select id="f-type" name="type">
+      <option>Car or truck</option>
+      <option>Home</option>
+      <option>Business</option>
+     </select>
+     <label for="f-msg">Anything we should know</label>
+     <textarea id="f-msg" name="msg"></textarea>
+     <button class="send" type="submit">Request a call back (demo)</button>
+     <div class="demo" id="demo-msg" role="status" hidden>Demo only. Nothing was sent.</div>
+    </form>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ Northern Plains Locksmith, Minot ND. <span class="tbc">[owner to confirm footer name and year]</span>
+</footer>
+
+<script>
+document.getElementById('demoform').addEventListener('submit',function(e){e.preventDefault();document.getElementById('demo-msg').hidden=false;});
+</script>
+</body>
+</html>
