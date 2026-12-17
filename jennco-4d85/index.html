@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Housekeeping in Saskatoon | Jenn &amp; Co Housekeeping (concept mock)</title>
+<meta name="description" content="Concept mock of a Saskatoon housekeeping homepage with a clear request-a-clean path and tap to call.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HouseCleaningService",
+  "name": "Jenn & Co Housekeeping",
+  "url": "https://www.jenncohousekeeping.com",
+  "telephone": "+1-306-261-3351",
+  "email": "contact@jenncohousekeeping.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Saskatoon",
+    "addressRegion": "SK",
+    "addressCountry": "CA"
+  },
+  "areaServed": ["Saskatoon", "Grasswood", "Casa Rio", "Riverside Estates", "Martensville"],
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:00",
+    "closes": "17:00"
+  }]
+}
+</script>
+<style>
+:root{--sand:#dcd9d0;--sage:#495a58;--ink:#2b3534;--deep:#3f4a49;--clay:#d4967d;--white:#fff;--serif:"Baskerville","Baskerville Old Face","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font:300 18px/1.65 var(--serif);-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--sage);line-height:1.15;margin:0 0 .5em}
+h2{font-size:2.1rem}h3{font-size:1.5rem}
+a{color:var(--sage)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 6px var(--clay)}
+.banner{background:#1d2524;color:var(--white);text-align:center;padding:.6rem 1rem;font-size:.95rem;font-weight:400}
+header{background:var(--deep);color:var(--white)}
+.bar{max-width:1120px;margin:0 auto;padding:1rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.logo{font-size:1.5rem;font-weight:500;color:var(--white);text-decoration:none}
+nav{display:flex;gap:1.5rem;flex-wrap:wrap}
+nav a{color:var(--white);text-decoration:none;padding:.25rem 0;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:var(--white)}
+.hero{background:var(--deep);color:var(--white);text-align:center;padding:4.5rem 1.25rem 7rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-1px;height:70px;background:var(--sand);border-radius:50% 50% 0 0/100% 100% 0 0}
+.hero h1{color:var(--white);font-size:clamp(2.2rem,6vw,3.8rem);margin-bottom:.3em}
+.hero p{max-width:640px;margin:0 auto 1.6rem;font-size:1.35rem}
+.cta{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font:400 1.05rem var(--serif);padding:.85rem 2rem;border-radius:300px;border:1px solid var(--sage);color:var(--sage);background:transparent;text-decoration:none;cursor:pointer;min-height:48px}
+.btn.fill{background:var(--clay);border-color:var(--clay);color:var(--ink)}
+.hero .btn{border-color:var(--white);color:var(--white)}
+.hero .btn.fill{background:var(--clay);border-color:var(--clay);color:var(--ink)}
+.btn:hover{filter:brightness(1.06)}
+main section{max-width:1120px;margin:0 auto;padding:3rem 1.25rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{background:var(--white);border-radius:14px;padding:1.6rem;border-top:6px solid var(--clay)}
+.card p{margin:.4em 0 0}
+.band{background:var(--sage);color:var(--white)}
+.band h2,.band h3{color:var(--white)}
+.band a{color:var(--white)}
+.band .wrap{max-width:1120px;margin:0 auto;padding:3rem 1.25rem}
+ul.ticks{padding-left:1.2rem}
+ul.ticks li{margin:.3rem 0}
+.places{display:flex;flex-wrap:wrap;gap:.6rem;padding:0;list-style:none;margin:1rem 0 0}
+.places li{background:var(--white);color:var(--ink);padding:.35rem 1rem;border-radius:300px;font-weight:400}
+details{background:var(--white);border-radius:10px;padding:.9rem 1.2rem;margin:.6rem 0}
+summary{cursor:pointer;font-weight:500;color:var(--sage);min-height:32px}
+form{color:var(--ink);background:var(--white);border-radius:14px;padding:1.6rem;display:grid;gap:1rem}
+label{display:block;font-weight:500;color:var(--sage);margin-bottom:.2rem}
+input,select,textarea{width:100%;font:400 1rem var(--serif);padding:.7rem .8rem;border:1px solid #6b7776;border-radius:8px;background:var(--white);color:var(--ink);min-height:48px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.demo{background:#fff3ec;border:1px dashed var(--ink);padding:.6rem .9rem;border-radius:8px;font-size:.95rem;font-weight:400}
+#thanks{display:none;background:var(--sand);padding:.8rem 1rem;border-radius:8px;font-weight:400}
+footer{background:var(--deep);color:var(--white);text-align:center;padding:2.5rem 1.25rem}
+footer a{color:var(--white)}
+@media (max-width:390px){
+  body{font-size:17px}
+  h2{font-size:1.7rem}
+  .two,.cards,.row{grid-template-columns:1fr;gap:1.2rem}
+  .hero{padding:3rem 1rem 6rem}
+  .cta .btn{width:100%;text-align:center}
+  nav{gap:1rem}
+}
+@media (max-width:720px){.two,.cards,.row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Concept mock made to show what could be improved. Not their live website.</div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#top">Jenn &amp; Co Housekeeping</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#areas">Areas</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:+13062613351">(306) 261-3351</a>
+    </nav>
+  </div>
+</header>
+<main id="top">
+  <div class="hero">
+    <h1>Housekeeping in Saskatoon</h1>
+    <p>Compassionate cleaning for every body and every home, on a weekly, bi-weekly or monthly rhythm that suits you.</p>
+    <div class="cta">
+      <a class="btn fill" href="#contact">Request a clean</a>
+      <a class="btn" href="tel:+13062613351">Call (306) 261-3351</a>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="s-h">
+    <h2 id="s-h">Our services</h2>
+    <div class="cards">
+      <div class="card"><h3>Weekly and bi-weekly cleans</h3><p>A clean of your whole home, or the parts that matter most to you, on a steady weekly or bi-weekly schedule. Cleaning supplies are included.</p></div>
+      <div class="card"><h3>Monthly cleans</h3><p>A standard clean of the whole home every four weeks, shaped around your priorities. Cleaning supplies are included.</p></div>
+      <div class="card"><h3>Move out and one-time cleans</h3><p>Wall washing, baseboards, inside the fridge, oven and microwave, cabinets inside and out, and bathrooms. Supplies and vacuum are brought along.</p></div>
+    </div>
+    <p style="margin-top:1.5rem">Rates and time estimates are shared when you ask for a quote. <em>[owner to confirm whether to show rates on this page]</em></p>
+  </section>
+
+  <div class="band">
+    <div class="wrap two">
+      <div>
+        <h2>What a standard clean covers</h2>
+        <p>Not sure what to expect? Here is the short version, and the full checklist and prep guide sit on their own pages.</p>
+      </div>
+      <ul class="ticks">
+        <li>Dusting and wiping surfaces, light switches, railings and door handles</li>
+        <li>Full bathroom clean, tub and shower, toilet, vanity and baseboards</li>
+        <li>Kitchen counters, cabinet fronts, outside of appliances and the inside of the microwave</li>
+        <li>Vacuuming and mopping all floors</li>
+        <li>Garbage emptied, beds made, light tidying of bedrooms</li>
+        <li>Laundry help, light organizing and oven or fridge cleaning by request</li>
+      </ul>
+    </div>
+  </div>
+
+  <section id="areas" aria-labelledby="a-h">
+    <div class="two">
+      <div>
+        <h2 id="a-h">Cleaning across Saskatoon and nearby</h2>
+        <p>We serve Saskatoon and surrounding communities within a 30-minute radius, including Grasswood, Casa Rio, Riverside Estates and Martensville. If you are not sure your home is in range, ask and we will confirm. Travel outside Saskatoon city limits may include a fee, ask for a quote.</p>
+        <ul class="places"><li>Saskatoon</li><li>Grasswood</li><li>Casa Rio</li><li>Riverside Estates</li><li>Martensville</li></ul>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Monday to Friday, 9:00am to 5:00pm. Closed weekends and stat holidays.</p>
+        <p>Prefer to talk? <a href="tel:+13062613351">Call (306) 261-3351</a> or write to <a href="mailto:contact@jenncohousekeeping.com">contact@jenncohousekeeping.com</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="f-h">
+    <h2 id="f-h">Good to know before you book</h2>
+    <details><summary>Do you bring your own supplies?</summary><p>Yes, with Shaklee and Method products for a safe, eco-conscious clean. We ask clients to provide toilet bowl cleaner and a brush if possible.</p></details>
+    <details><summary>Can you help with laundry or organizing?</summary><p>Yes, we can wash and fold bedding and towels and offer light organizing on request. Deeper decluttering is booked separately after a consultation.</p></details>
+    <details><summary>Is there anything you do not do?</summary><p>We do not handle biohazardous tasks or pet waste.</p></details>
+  </section>
+
+  <div class="band">
+    <section id="contact" class="wrap" aria-labelledby="c-h" style="padding:3rem 1.25rem">
+      <h2 id="c-h">Request a clean</h2>
+      <p>Tell us a little about your home and we will get back to you, usually within 24 to 48 hours.</p>
+      <form id="req" novalidate>
+        <div class="demo" role="note">Demo only. This form sends nothing. On the real site it would go to contact@jenncohousekeeping.com <em>[owner to confirm]</em>.</div>
+        <div class="row">
+          <div><label for="fn">First name (required)</label><input id="fn" name="fn" autocomplete="given-name" required></div>
+          <div><label for="ln">Last name (required)</label><input id="ln" name="ln" autocomplete="family-name" required></div>
+        </div>
+        <div class="row">
+          <div><label for="ph">Phone (required)</label><input id="ph" name="ph" type="tel" autocomplete="tel" required></div>
+          <div><label for="em">Email (required)</label><input id="em" name="em" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="row">
+          <div><label for="sc">Cleaning schedule (required)</label>
+            <select id="sc" name="sc" required><option value="">Select an option</option><option>Weekly</option><option>Bi-weekly</option><option>Monthly (every 4 weeks)</option><option>Move out or one-time</option></select></div>
+          <div><label for="ar">Area of the city you live in (required)</label><input id="ar" name="ar" required></div>
+        </div>
+        <div><label for="nt">Anything we should know about your home?</label><textarea id="nt" name="nt" rows="3"></textarea></div>
+        <button class="btn fill" type="submit">Send request (demo)</button>
+        <div id="thanks" role="status">Thanks. This is a demo, so nothing was sent.</div>
+      </form>
+    </section>
+  </div>
+</main>
+<footer>
+  <p style="margin:0 0 .4rem;font-size:1.3rem">Jenn &amp; Co Housekeeping</p>
+  <p style="margin:0">Saskatoon, SK &middot; <a href="tel:+13062613351">(306) 261-3351</a> &middot; <a href="mailto:contact@jenncohousekeeping.com">contact@jenncohousekeeping.com</a></p>
+</footer>
+<script>
+document.getElementById('req').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block'});
+</script>
+</body>
+</html>
