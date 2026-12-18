@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMW and MINI specialist garage in Redruth, Cornwall | Howard (concept mock)</title>
+<meta name="description" content="Concept mock of a homepage for Howard BMW and MINI Specialist, Redruth, Cornwall.">
+<meta name="robots" content="noindex">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Howard BMW & MINI Specialist","telephone":"+44 1209 212633","email":"info@howardcornwall.co.uk","address":{"@type":"PostalAddress","streetAddress":"Unit 32, Cardrew Industrial Estate","addressLocality":"Redruth","addressRegion":"Cornwall","postalCode":"TR15 1SS","addressCountry":"GB"}}
+</script>
+<style>
+:root{--ink:#1d1d1b;--red:#e30613;--cyan:#006a99;--cyanbg:#009fe3;--grey:#f5f5f5;--text:#555}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.7 Raleway,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--text);background:#fff}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #ff8a00;outline-offset:2px}
+.banner{background:#fff3b0;color:#1a1a1a;text-align:center;padding:10px 16px;font-weight:bold;border-bottom:2px solid var(--ink)}
+.note{background:#fff3bf;color:#3a2e00;padding:1px 6px;border-radius:4px;font-size:.88em;font-style:normal}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--ink)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:600;line-height:1.2}
+.logo i{display:block;width:46px;height:26px;background:linear-gradient(90deg,#e30613 0 33%,#1c69d4 33% 66%,#fff 66%);transform:skewX(-20deg);border-radius:2px}
+.logo b{font-weight:800;letter-spacing:1px}
+.logo small{display:block;font-size:12px;letter-spacing:2px;color:#ccc;font-weight:500}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav a{display:block;color:#ddd;text-decoration:none;padding:10px 16px;font-size:15px}
+nav a:hover{color:#fff}
+nav a.on{background:var(--red);color:#fff}
+.hero{background:linear-gradient(160deg,#0b0b0b,#2b2f33 60%,#3a4046);color:#fff;text-align:center;padding:84px 0}
+.hero h1{font-weight:300;font-size:46px;line-height:1.2;margin:0 0 18px}
+.hero p{font-size:20px;font-weight:300;max-width:640px;margin:0 auto 28px;color:#eee}
+.btn{display:inline-block;color:#fff;border:2px solid #fff;font-weight:500;padding:13px 28px;text-decoration:none;font-size:17px}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red)}
+.btn.red:hover{background:#b80510;color:#fff}
+.btn.dark{border-color:var(--ink);color:var(--ink)}
+.btn.dark:hover{background:var(--ink);color:#fff}
+.photo{margin:26px auto 0;max-width:560px;border:2px dashed #7a8791;padding:14px;color:#cfd6db;font-size:14px}
+section{padding:54px 0}
+.grey{background:var(--grey)}
+h2{font-weight:300;font-size:32px;line-height:1.25;color:#333;margin:0 0 10px}
+.lead{font-size:18px;margin:0 0 28px}
+h3{font-weight:500;font-size:20px;color:#333;margin:0 0 8px}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc>div{background:#fff;border-top:4px solid var(--red);padding:22px;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.svc h4{margin:14px 0 4px;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--cyan)}
+.svc p{margin:0}
+.about{background:var(--cyanbg);color:#00263a}
+.about h2{color:#00263a}
+.about p{max-width:760px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+address{font-style:normal}
+.tel{font-size:26px;font-weight:700;text-decoration:none}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:600;display:block;margin-bottom:4px;color:#333}
+input,textarea{width:100%;font:inherit;padding:10px;border:1px solid #777;border-radius:3px}
+button{background:var(--red);color:#fff;border:0;font:600 17px Raleway,Arial,sans-serif;padding:13px 22px;cursor:pointer}
+.demo{background:#fff3b0;color:#1a1a1a;padding:8px 12px;font-weight:bold;font-size:14px}
+#msg{font-weight:bold;color:#0b5b2a;min-height:1.5em}
+footer{background:var(--ink);color:#ccc;font-size:14px;padding:22px 0}
+footer a{color:#fff}
+.callbar{display:none}
+@media (max-width:700px){
+ .wrap{padding:0 16px}
+ header .wrap{flex-direction:column;align-items:flex-start}
+ nav ul{display:grid;grid-template-columns:1fr 1fr;width:100%}
+ .hero{padding:48px 0}
+ .hero h1{font-size:30px}
+ .hero p{font-size:18px}
+ .btn{display:block;margin-bottom:10px}
+ section{padding:38px 0}
+ h2{font-size:26px}
+ .svc,.contact{grid-template-columns:1fr}
+ .callbar{display:block;position:sticky;bottom:0;background:var(--red);text-align:center;padding:14px;z-index:5}
+ .callbar a{color:#fff;font-weight:700;text-decoration:none;font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Concept mock made to show what could be improved. Not their live website.</div>
+<header><div class="wrap">
+<a class="logo" href="#top" aria-label="Howard BMW and MINI Specialist, home"><i aria-hidden="true"></i><span><b>HOWARD</b><small>BMW &amp; MINI SPECIALIST</small></span></a>
+<nav aria-label="Main"><ul>
+<li><a class="on" href="#top">Home</a></li>
+<li><a href="#bmw">BMW Cars</a></li>
+<li><a href="#mini">MINI Cars</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<h1>BMW and MINI specialist garage in Redruth, Cornwall</h1>
+<p>We provide a professional and friendly service to a growing number of customers across Cornwall.</p>
+<a class="btn red" href="tel:01209212633">Call us on 01209 212633</a>
+<a class="btn" href="#contact">Contact Us Today</a>
+<div class="photo">[Photo placeholder. Their live site shows a BMW headlight photo here. Owner to supply the photo.]</div>
+</div></div>
+
+<section class="grey" id="services"><div class="wrap">
+<h2>Independent BMW &amp; MINI Specialist</h2>
+<p class="lead">We provide a professional and friendly service!</p>
+<div class="svc">
+<div id="servicing"><h3>Servicing</h3>
+<h4>BMW</h4><p>Whether you drive a newer BMW subject to Condition Based Service (CBS) regimes or require an Inspection I or II service for an older vehicle our technicians have both the know-how and specialist tools to hand.</p>
+<h4>MINI</h4><p>While older vehicles may still be subject to Inspection I or II service regimes, current MINIs, in common with all BMW Group vehicles, employ Condition Based Service (CBS) regimes. We cater for both.</p></div>
+<div id="repairs"><h3>Repairs</h3>
+<h4>BMW</h4><p>Whether changing common consumables like brake pads or undertaking more involved repairs, our team and workshop facilities are well-equipped to put your car back on the road with minimum fuss.</p>
+<h4>MINI</h4><p>Whether your MINI requires a routine part replacement or requires more complex work to be undertaken, our team of skilled technicians and comprehensively equipped workshop will ensure you have your car back in full working order.</p></div>
+<div id="upgrades"><h3>Upgrades</h3>
+<h4>BMW</h4><p>For customers wishing to unlock added performance and improved fuel economy from their cars we can provide advice on a range of upgrades relating to suspension, braking and ECU tweaks.</p>
+<h4>MINI</h4><p>We are pleased to provide MINI owners looking to improve the handling of their cars with advice on tweaking suspension set-ups, braking systems, or in regard to ECU remapping services.</p></div>
+<div id="inspections"><h3>Inspections</h3>
+<h4>BMW</h4><p>If you are in the market for a used BMW or MINI and would like impartial advice on the vehicle we can arrange a pre-purchase inspection for you.</p>
+<h4>MINI</h4><p>We can provide pre-purchase inspections to customers looking to purchase second-hand MINIs.</p></div>
+</div>
+</div></section>
+
+<section id="bmw"><div class="wrap">
+<h2>Independent BMW Specialist</h2>
+<p>Whether you drive a 1-series or a 7, a brand new car or a classic, we have both the know-how and resources to keep your car performing to its true potential. With regular servicing and competent repairs we can keep you on the road for many years ahead.</p>
+</div></section>
+
+<section class="grey" id="mini"><div class="wrap">
+<h2>Independent MINI Specialist</h2>
+<p>Our mechanics have extensive experience of working with MINI cars, employing the same BMW Group diagnostic technology and workshop facilities that we use to service and repair the vehicles of our other customers.</p>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+<h2>About Howard Cornwall</h2>
+<p>As an independent BMW and MINI specialist, we provide a professional and friendly service to a growing number of customers across Cornwall.</p>
+<p>Using our fully up-to-date diagnostic tools we can carry out coding and programming of all BMW/MINI control units. We are pleased to provide you with a comprehensive service, whether you need to have your car serviced, repaired and/or have accessories retrofitted to it.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Get in touch</h2>
+<div class="contact">
+<div>
+<p><strong>Howard BMW &amp; MINI Specialist</strong></p>
+<address>Unit 32, Cardrew Industrial Estate<br>Redruth, Cornwall<br>TR15 1SS</address>
+<p><strong>Phone</strong><br><a class="tel" href="tel:01209212633">01209 212633</a></p>
+<p><strong>Email</strong><br><a href="mailto:info@howardcornwall.co.uk">info@howardcornwall.co.uk</a></p>
+<p><span class="note">[owner to confirm opening hours, none are on the live site]</span></p>
+</div>
+<form id="f" novalidate>
+<div class="demo">Demo only. This form sends nothing.</div>
+<div><label for="n">Name (required)</label><input id="n" name="n" autocomplete="name" required></div>
+<div><label for="t">Telephone</label><input id="t" name="t" type="tel" autocomplete="tel"></div>
+<div><label for="m">Your car and what you need (required)</label><textarea id="m" name="m" rows="5" required></textarea></div>
+<button type="submit">Send (demo)</button>
+<div id="msg" role="status"></div>
+</form>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>&copy; Howard BMW &amp; MINI Specialist. <a href="tel:01209212633">01209 212633</a> | <a href="mailto:info@howardcornwall.co.uk">info@howardcornwall.co.uk</a></p>
+</div></footer>
+<div class="callbar"><a href="tel:01209212633">Call 01209 212633</a></div>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('msg').textContent='Demo only. Nothing was sent.';});
+</script>
+</body>
+</html>
