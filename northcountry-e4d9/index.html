@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage in Redruth, Cornwall | North Country Garage (concept mock)</title>
+<meta name="description" content="Concept mock of a homepage for North Country Garage Ltd, Redruth, Cornwall.">
+<meta name="robots" content="noindex">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"North Country Garage Ltd","telephone":"+44 1209 315800","email":"enquiries@northcountrygarage.co.uk","address":{"@type":"PostalAddress","addressLocality":"Redruth","addressRegion":"Cornwall","postalCode":"TR16 4AA","addressCountry":"GB"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}]}
+</script>
+<style>
+:root{--page:#222;--panel:#191919;--text:#f7f7f7;--cyan:#00c0ff;--b1:#00325d;--b2:#00559f;--line:#3a3a3a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 "Open Sans","Segoe UI",Arial,Helvetica,sans-serif;color:var(--text);background:var(--page)}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #ffd800;outline-offset:2px}
+.banner{background:#fff3b0;color:#1a1a1a;text-align:center;padding:10px 16px;font-weight:bold;border-bottom:2px solid var(--b1)}
+.note{background:#fff3bf;color:#3a2e00;padding:1px 6px;border-radius:4px;font-size:.88em;font-style:normal}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.topbar{background:#111;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.topbar a{text-decoration:none;font-weight:bold}
+.brand{display:flex;justify-content:center;padding:26px 0 18px}
+.logo{display:inline-block;background:#fff;color:#111;border:6px solid #2a8fd8;border-radius:4px;padding:14px 28px;font:800 24px/1.1 "Open Sans","Segoe UI",Arial,sans-serif;text-align:center;text-decoration:none;letter-spacing:.3px}
+.logo small{display:block;font-size:12px;font-weight:700;letter-spacing:2px;margin-top:4px;color:#00325d}
+nav{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-bottom:24px}
+nav ul{list-style:none;margin:0;padding:6px;display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+nav a{display:block;color:var(--cyan);text-decoration:none;padding:12px 22px;border-radius:6px}
+nav a:hover{background:#2c2c2c}
+.hero{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:34px 28px;margin-bottom:24px}
+h1{font:700 34px/1.2 "Open Sans","Segoe UI",Arial,sans-serif;color:var(--cyan);margin:0 0 14px}
+.hero p{max-width:680px;margin:0 0 22px}
+.btn{display:inline-block;background:linear-gradient(var(--b1),var(--b2));color:var(--text);font-weight:700;padding:13px 24px;border-radius:6px;text-decoration:none;border:1px solid #0a4a86}
+.btn:hover{background:#00559f}
+.btn.alt{background:transparent;border:2px solid var(--cyan);color:var(--cyan);margin-left:8px}
+.photo{margin-top:24px;border:2px dashed #4b6b86;border-radius:8px;padding:18px;color:#c7d6e3;font-size:14px}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:start}
+.card,.side{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+h2{font:700 26px/1.25 "Open Sans","Segoe UI",Arial,sans-serif;color:var(--cyan);margin:0 0 12px}
+.side h2{margin:-22px -22px 16px;padding:12px 22px;background:linear-gradient(var(--b1),var(--b2));color:var(--text);font-size:18px;text-align:center;border-radius:9px 9px 0 0}
+h3{font:600 19px/1.3 "Open Sans","Segoe UI",Arial,sans-serif;margin:0 0 8px;color:var(--text)}
+section{margin:0 0 24px}
+.svcs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin:0;padding:0;list-style:none}
+.svcs li{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--b2);border-radius:8px;padding:18px}
+.svcs p{margin:0 0 10px}
+.call{font-weight:700;text-decoration:none}
+.list{columns:2;padding-left:20px;margin:8px 0 0}
+.price{display:inline-block;background:#fff;color:#00325d;font-weight:800;padding:2px 12px;border-radius:4px}
+dl{margin:0}dt{font-weight:700;margin-top:10px}dd{margin:0}
+.tel{font-size:24px;font-weight:800;text-decoration:none}
+form{display:grid;gap:14px;max-width:560px}
+label{font-weight:700;display:block;margin-bottom:4px}
+input,textarea{width:100%;font:inherit;padding:10px;border:1px solid #777;border-radius:6px;background:#fff;color:#111}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{width:auto;margin-top:5px}
+button{background:linear-gradient(var(--b1),var(--b2));color:var(--text);border:1px solid #0a4a86;font:700 17px "Open Sans",Arial,sans-serif;padding:12px 20px;border-radius:6px;cursor:pointer}
+.demo{background:#fff3b0;color:#1a1a1a;padding:8px 12px;border-radius:6px;font-weight:bold;font-size:14px}
+#msg{font-weight:bold;color:#7be29a;min-height:1.5em}
+footer{background:#111;margin-top:30px;padding:22px 0;font-size:14px;text-align:center}
+footer p{margin:6px 0}
+@media (max-width:700px){
+ .wrap{padding:0 14px}
+ .cols,.svcs{grid-template-columns:1fr}
+ .list{columns:1}
+ h1{font-size:26px}
+ h2{font-size:23px}
+ .hero{padding:24px 18px}
+ .btn{display:block;text-align:center}
+ .btn.alt{margin:10px 0 0}
+ nav ul{display:grid;grid-template-columns:1fr 1fr}
+ nav a{text-align:center;padding:12px 8px}
+ .topbar .wrap{justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="banner" role="note">Concept mock made to show what could be improved. Not their live website.</div>
+<div class="topbar"><div class="wrap"><span>Monday to Friday, 8am to 5pm</span><a href="tel:01209315800">Call 01209 315800</a></div></div>
+<div class="wrap">
+<header class="brand"><a class="logo" href="#top">NORTH COUNTRY GARAGE LTD<small>REDRUTH, CORNWALL</small></a></header>
+<nav aria-label="Main"><ul>
+<li><a href="#top">Home</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#store">North Country Village Store</a></li>
+<li><a href="#contact">Contact Us</a></li>
+</ul></nav>
+
+<main id="top">
+<div class="hero">
+<h1>MOT testing, servicing and repairs garage in Redruth, Cornwall</h1>
+<p>North Country Garage is an independent family run business based in Redruth, Cornwall. Call to book in, or drop in to Reception.</p>
+<a class="btn" href="tel:01209315800">Call 01209 315800</a><a class="btn alt" href="#contact">Send an enquiry</a>
+<div class="photo">[Photo placeholder. Their live site shows photos of the garage and workshop here. Owner to supply the photos.]</div>
+</div>
+
+<section id="services">
+<h2>Services at our Redruth garage</h2>
+<ul class="svcs">
+<li id="mot"><h3>MOT Testing</h3>
+<p><span class="price">ONLY &pound;50</span> <span class="note">[owner to confirm the current price]</span></p>
+<p>We cover large vehicles, commercial vehicles, camper vans and motorbikes. We can MOT, service and carry out repairs to all makes and models, of vans and light commercial vehicles. MOT Class 7 = Goods vehicles over 3000kg up to 3500kg DGW. We are also able to carry out MOTs and interim testing on all Cornwall Council, Hackney and Private Hire Vehicles.</p>
+<p>To book in please call <a class="call" href="tel:01209315800">01209 315800</a>, or drop in to Reception.</p></li>
+<li id="diagnostics"><h3>Diagnostics</h3>
+<p>As cars have become more and more reliant on electronics to manage the different systems on board a modern vehicle, we have invested heavily in training and sophisticated diagnostic equipment to stay ahead with ever changing technology. We have generic tools that will do the job no matter what make vehicle you have.</p>
+<p><a class="call" href="tel:01209315800" aria-label="Call about Diagnostics, 01209 315800">Call 01209 315800</a></p></li>
+<li id="repairs"><h3>Repairs</h3>
+<p>Inside the engine or inside the cabin, we are here to help you solve your car problems. Call us now.</p>
+<p><a class="call" href="tel:01209315800" aria-label="Call about Repairs, 01209 315800">Call 01209 315800</a></p></li>
+<li id="tyres"><h3>Tyres</h3>
+<p>In need of new tyres? Give us a call today and we will be happy to quote for your specific budget and requirements.</p>
+<p><a class="call" href="tel:01209315800" aria-label="Call about Tyres, 01209 315800">Call 01209 315800</a></p></li>
+<li id="forte"><h3>Forte Machine</h3>
+<p>Forté Power-Clean allows direct cleaning of a vehicle's problem area with new specially formulated treatments. It covers fuel injection, diesel turbo, air intake and DPF cleaning, without dismantling.</p>
+<p><a class="call" href="tel:01209315800" aria-label="Call about the Forte Machine, 01209 315800">Call 01209 315800</a></p></li>
+<li id="more"><h3>What we have to offer</h3>
+<p>We cover a wide range of services including</p>
+<ul class="list"><li>Air Conditioning</li><li>Brakes</li><li>Electronics</li><li>Diagnostics</li><li>Recovery</li><li>Servicing</li><li>Tyres</li><li>MOT Testing</li><li>Exhausts</li><li>Clutches</li><li>Steering Alignment</li><li>Automatic Transmissions</li><li>Courtesy Car</li></ul></li>
+</ul>
+</section>
+
+<div class="cols">
+<section id="about" class="card">
+<h2>A family run garage in Redruth</h2>
+<p>North Country Garage is an independent family run business based in Redruth, Cornwall. Our professional service and renowned expertise makes us the number one choice in the locality and surrounding areas. <span class="note">[owner to confirm the "number one choice" wording, it is their own sentence]</span></p>
+<p>Our state of the art workshops and equipment ensures that we can offer exceptional quality and service.</p>
+<p id="store"><strong>North Country Village Store.</strong> Here at North Country Garage we also have a village store, stocking the essentials from milk and bread to toiletries and sweet treats.</p>
+</section>
+<aside class="side" id="contact" aria-label="Contact details">
+<h2>Contact us today</h2>
+<dl>
+<dt>Address</dt><dd>North Country Garage Ltd<br>Redruth<br>Cornwall<br>TR16 4AA</dd>
+<dt>Telephone</dt><dd><a class="tel" href="tel:01209315800">01209 315800</a></dd>
+<dt>Email</dt><dd><a href="mailto:enquiries@northcountrygarage.co.uk">enquiries@northcountrygarage.co.uk</a></dd>
+<dt>Opening Hours</dt><dd>Monday &ndash; Friday: 8am &ndash; 5pm<br>Saturday &amp; Sunday: Closed</dd>
+</dl>
+</aside>
+</div>
+
+<section class="card" aria-labelledby="fh">
+<h2 id="fh">Send an enquiry</h2>
+<form id="f" novalidate>
+<div class="demo">Demo only. This form sends nothing.</div>
+<div><label for="n">Name (required)</label><input id="n" name="n" autocomplete="name" required></div>
+<div><label for="e">Email (required)</label><input id="e" name="e" type="email" autocomplete="email" required></div>
+<div><label for="m">Enquiry (required)</label><textarea id="m" name="m" rows="5" required></textarea></div>
+<label class="chk" for="a"><input id="a" type="checkbox" required> I agree with the privacy policy and am happy for my information to be processed.</label>
+<button type="submit">Submit (demo)</button>
+<div id="msg" role="status"></div>
+</form>
+</section>
+</main>
+</div>
+<footer><div class="wrap">
+<p><a href="#top">Home</a> | <a href="#services">Services</a> | <a href="#store">North Country Village Store</a> | <a href="#contact">Contact Us</a></p>
+<p>Call <a href="tel:01209315800">01209 315800</a></p>
+<p>&copy; 2026 North Country Garage Ltd <span class="note">[owner to confirm the year, the live site says 2018]</span></p>
+</div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();document.getElementById('msg').textContent='Demo only. Nothing was sent.';});
+</script>
+</body>
+</html>
